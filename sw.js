@@ -1,5 +1,5 @@
 // Guarda só os arquivos do próprio app para abrir sem internet. Respostas do banco nunca entram no cache.
-const C = 'gabrielle-v1';
+const C = 'gabrielle-v2';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(clients.claim()));
 self.addEventListener('fetch', (e) => {
